@@ -4,8 +4,8 @@
   "description": "Backend for authentication and dashboard application",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js"
+    "start": "node init && node src/index.js",
+    "dev": "node init && nodemon src/index.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
@@ -19,4 +19,4 @@
   "devDependencies": {
     "nodemon": "^3.0.1"
   }
-} 
+}
